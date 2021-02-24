@@ -15,17 +15,17 @@
 
 ## TA Changes:
 1. Left Align the experiment names in the list.
-2. Add an icon to indicate the comment
+2. Add an icon to indicate commenting
 
 3. QR Code Workflow (Missed this, recheck)
 4. TA will check if we need to have pass and fail only for QR code bar (???)
 
-5. Need to submit the screens as 1 PDF. Should have navigation arrows as well. 
+5. Need to submit storyboard as 1 PDF. Should have navigation arrows as well. 
   - :star: Recommended: Snapshot of each screen + entire storyboard
 
 6. Experiment should be an interface or at least an abstract class
 7. `Manager` not standard -> Maybe `handler` or "util class"
-8. Need to document our meetings.
+8. Need to document our meetings with wiki.
 
 ---
 
@@ -35,7 +35,7 @@
 - Can add button in a trial to record location
 - Can do textbox, but need autocomplete. 
 - Other team is just scrolling on the map and click.
-- Lat Lon seems to be the more important.
+- Lat Lon seems to be the most important.
 
 ### Re: Trial vs Experiment
 Each event occurrence is a trial.
