@@ -17,7 +17,7 @@
   - :star: Recommended: Snapshot of each screen + entire storyboard
 
 6. Experiment should be an interface or at least an abstract class
-7. `Manage` not standard -> Maybe `handler` or "util class"
+7. `Manager` not standard -> Maybe `handler` or "util class"
 8. Need to document our meetings.
 
 ---
