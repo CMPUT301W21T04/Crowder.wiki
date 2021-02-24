@@ -1,3 +1,10 @@
+# Actionable Items:
+1. Add map functionality to the UI
+2. Finish the UML
+
+
+---
+
 ## TA Dev Suggestions:
 - May want to store location data, etc. in QR code
 - User should have a list of experiments it subscribed to. 
