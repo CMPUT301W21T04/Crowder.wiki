@@ -21,7 +21,7 @@ TA Changes:
 Work Items:
 - [x] Model Architecture for `Experiments` and `Trials`
 - [x] Controller Architecture
-- [ ] QR Code Architecture 
+- [x] QR Code Architecture (Justin) 
 - [ ] ~Maps~ **Out of scope** 
 - [ ] Searching
 - [ ] Statistics
