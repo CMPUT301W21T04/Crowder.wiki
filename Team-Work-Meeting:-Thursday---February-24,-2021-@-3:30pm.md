@@ -15,8 +15,8 @@ Link: https://xd.adobe.com/view/98b16644-8a0a-4277-aa37-29b7d7842cc5-cde2/
 ## UML
 
 TA Changes:
-- [x] Changed `Manager` classes to `Handler`
-- [x] User should have a list of experiments it subscribed to.
+- [x] Changed `Manager` classes to `Handler` - Nathan Mikhail
+- [x] User should have a list of experiments it subscribed to. - Nathan Mikhail
 
 Work Items:
 - [x] Model Architecture for `Experiments` and `Trials`
