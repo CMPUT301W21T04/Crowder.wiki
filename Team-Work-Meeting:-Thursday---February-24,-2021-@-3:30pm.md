@@ -8,7 +8,7 @@ Addressed the following TA comments as a group:
 Other work:
 - [] Stats Page + Histogram UI
 
-- Created exports for storyboard screens and full screen.
+- Created exports for storyboard screens and full screen. (Raynard)
 
 Link: https://xd.adobe.com/view/98b16644-8a0a-4277-aa37-29b7d7842cc5-cde2/
 
@@ -20,7 +20,7 @@ TA Changes:
 
 Work Items:
 - [x] Model Architecture for `Experiments` and `Trials` (Raynard, Nathan, Justin, Dan, Ryan)
-- [x] Controller Architecture (Faisal, Nathan, Dan)
+- [x] Controller Architecture (Faisal, Nathan)
 - [x] QR Code Architecture (Justin) 
 - [ ] ~Maps~ **Out of scope** 
 - [ ] Searching
