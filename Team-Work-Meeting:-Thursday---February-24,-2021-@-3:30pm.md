@@ -24,7 +24,7 @@ Work Items:
 - [x] QR Code Architecture (Justin) 
 - [ ] ~Maps~ **Out of scope** 
 - [ ] Searching
-- [ ] Statistics
+- [ ] Statistics (Raynard)
 
 
 
