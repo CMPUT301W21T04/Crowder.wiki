@@ -1,0 +1,30 @@
+## Storyboard:
+
+Addressed the following TA comments as a group:
+- [x] Fixed alignment of experiments. 
+- [x] Added reply button to the question fields in experiment comments.
+- [x] Added Map screen for each experiment.
+
+Other work:
+- [] Stats Page + Histogram UI
+
+- Created exports for storyboard screens and full screen.
+
+Link: https://xd.adobe.com/view/98b16644-8a0a-4277-aa37-29b7d7842cc5-cde2/
+
+## UML
+
+TA Changes:
+- [x] Changed `Manager` classes to `Handler`
+- [x] User should have a list of experiments it subscribed to.
+
+Work Items:
+- [x] Model Architecture for `Experiments` and `Trials`
+- [x] Controller Architecture
+- [ ] QR Code Architecture 
+- [ ] ~Maps~ **Out of scope** 
+- [ ] Searching
+- [ ] Statistics
+
+
+
