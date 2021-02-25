@@ -25,6 +25,7 @@ Work Items:
 - [ ] ~Maps~ **Out of scope** 
 - [ ] Searching
 - [ ] Statistics
+- [ ] Quality Control and Review (Ryan)
 
 
-
+*Notes: Ryan*
