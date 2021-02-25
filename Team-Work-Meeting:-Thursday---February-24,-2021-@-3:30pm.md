@@ -6,7 +6,8 @@ Addressed the following TA comments as a group:
 - [x] Added Map screen for each experiment.
 
 Other work:
-- [] Stats Page + Histogram UI
+- [ ] Stats Page + Histogram UI
+- [ ] Create MD file explaining each story board window
 
 - Created exports for storyboard screens and full screen. (Raynard)
 
