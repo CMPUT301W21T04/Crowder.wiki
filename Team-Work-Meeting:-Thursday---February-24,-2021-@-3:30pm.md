@@ -21,7 +21,7 @@ TA Changes:
 Work Items:
 - [x] Model Architecture for `Experiments` and `Trials` (Raynard, Nathan, Justin, Dan, Ryan, Faisal)
 - [x] Controller Architecture (Faisal, Nathan, Justin)
-- [x] QR Code Architecture (Justin) 
+- [x] QR Code Architecture (Justin, Dan) 
 - [ ] ~Maps~ **Out of scope** 
 - [ ] Searching
 - [ ] Statistics
