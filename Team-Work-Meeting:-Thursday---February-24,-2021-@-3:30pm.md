@@ -19,12 +19,12 @@ TA Changes:
 - [x] User should have a list of experiments it subscribed to. (Nathan)
 
 Work Items:
-- [x] Model Architecture for `Experiments` and `Trials` (Raynard, Nathan)
+- [x] Model Architecture for `Experiments` and `Trials` (Raynard, Nathan, Dan)
 - [x] Controller Architecture
 - [x] QR Code Architecture (Justin) 
 - [ ] ~Maps~ **Out of scope** 
 - [ ] Searching
-- [ ] Statistics (Raynard)
+- [ ] Statistics
 
 
 
