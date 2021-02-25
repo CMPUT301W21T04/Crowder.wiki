@@ -2,7 +2,7 @@
 
 Addressed the following TA comments as a group:
 - [x] Fixed alignment of experiments. (Nathan)
-- [x] Added reply button to the question fields in experiment comments.
+- [x] Added reply button to the question fields in experiment comments. (Ray, Nathan)
 - [x] Added Map screen for each experiment.
 
 Other work:
