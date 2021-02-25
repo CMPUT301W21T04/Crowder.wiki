@@ -16,7 +16,7 @@ Link: https://xd.adobe.com/view/98b16644-8a0a-4277-aa37-29b7d7842cc5-cde2/
 
 TA Changes:
 - [x] Changed `Manager` classes to `Handler` (Nathan)
-- [x] User should have a list of experiments it subscribed to. (Nathan)
+- [x] User should have a list of experiments it subscribed to. (Nathan, Dan)
 
 Work Items:
 - [x] Model Architecture for `Experiments` and `Trials` (Raynard, Nathan, Justin, Dan, Ryan)
