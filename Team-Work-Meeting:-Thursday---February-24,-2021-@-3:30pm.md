@@ -20,7 +20,7 @@ TA Changes:
 
 Work Items:
 - [x] Model Architecture for `Experiments` and `Trials` (Raynard, Nathan, Justin, Dan)
-- [x] Controller Architecture
+- [x] Controller Architecture (Nathan)
 - [x] QR Code Architecture (Justin) 
 - [ ] ~Maps~ **Out of scope** 
 - [ ] Searching
