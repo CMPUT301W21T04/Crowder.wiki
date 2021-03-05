@@ -4,11 +4,9 @@
 
 - [ ] Go through the stories and create tasks for each person
 - [ ] Discuss more detailed implementation of software
+- [x] Create the android application. See #25
 
-## File Structure:
-```
-
---- 
+---
 
 ### Re: Story-Task Separation
 Task tracking will be done within comments.
@@ -16,7 +14,7 @@ Each task will have:
 1. Dev work 
 2. Testing work
 
-**Checkbox and add name when done**
+**Checkbox and add your name when done**
 
 ### Hosting the Project Firebase DB
 Created a new Gmail for the team. 
@@ -28,7 +26,8 @@ Password: [redacted]
 ```
 
 ### High priority Tasks
-1. All Experiment Stories
-2. User
+1. Experiment Stories (01.01.* - 01.05.*)
+2. User (04.01.*)
+
 
 
