@@ -2,12 +2,12 @@
 
 ## Name Conventions
 
-### Java Code - Use camelCase
+**Java Code** - Use camelCase
 ```
 class experimentHandler 
 ```
 
-### Layout, Resources, String XMLs - Use snake_case
+**Layout, Resources, String XMLs** - Use snake_case
 ```
 some_view_id
 ```
