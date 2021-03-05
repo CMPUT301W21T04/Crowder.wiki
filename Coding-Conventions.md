@@ -1,5 +1,3 @@
-# Crowder Coding Conventions
-
 ## Name Conventions
 
 **Java Code** - Use camelCase
