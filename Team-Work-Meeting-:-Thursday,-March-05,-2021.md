@@ -2,8 +2,8 @@
 
 ## Work Items:
 
-- [ ] Go through the stories and create tasks for each person
-- [ ] Discuss more detailed implementation of software
+- [x] Go through the stories and create tasks for each person
+- [x] Discuss more detailed implementation of software
 - [x] Create the android application. See [PR](https://github.com/CMPUT301W21T04/Crowder/pull/25)
 
 File Structure:
@@ -32,9 +32,11 @@ UserName: crowderCmput301@gmail.com
 Password: [redacted]
 ```
 
-### High priority Tasks
+### High priority Tasks Planned
 1. Experiment Stories (01.01.* - 01.05.*)
-2. User (04.01.*)
+2. User (04.01.*-04.03.*)
 
+### Re: Scrum
+The team will have daily chat Scrums Probably on Google Chat.
 
 
