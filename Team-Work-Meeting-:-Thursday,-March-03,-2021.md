@@ -4,7 +4,14 @@
 
 - [ ] Go through the stories and create tasks for each person
 - [ ] Discuss more detailed implementation of software
-- [x] Create the android application. See #25
+- [x] Create the android application. See [PR](https://github.com/CMPUT301W21T04/Crowder/pull/25)
+
+File Structure:
+```
+/Handlers
+/Views
+/Models
+```
 
 ---
 
