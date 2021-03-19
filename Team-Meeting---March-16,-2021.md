@@ -5,3 +5,5 @@ Work Items:
 - User Handler + User Profile: Ryan
 - Stats : Faisal
 - Unit tests for singletons : Dan
+
+It's crunch time... take other tasks when you're done.
