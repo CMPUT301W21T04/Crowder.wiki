@@ -7,3 +7,6 @@ Work Items:
 - Unit tests for singletons : Dan
 
 It's crunch time... take other tasks when you're done.
+
+Other Task:
+- Set Up CI with Travis
