@@ -2,6 +2,7 @@
 
 Justin
 - QR Code Image generation (Barcode handler)
+- Handlers for new DAO
 
 Ray
 - Unpublish UI
